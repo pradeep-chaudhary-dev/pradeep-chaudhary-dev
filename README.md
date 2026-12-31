@@ -133,6 +133,79 @@ contact:     pradeephantra111@gmail.com
   </tr>
 </table>
 
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/TOTAL%20REPOSITORIES-42-00D4FF?style=flat-square&logo=github&logoColor=0d1117" />
+  <img src="https://img.shields.io/badge/DCS--TECH--2025-9%20REPOS-7C3AED?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/DCSTECHNOSIS2026-32%20REPOS-0b2545?style=flat-square&logo=github&logoColor=00D4FF" />
+  <img src="https://img.shields.io/badge/PUBLIC%20PROFILE-1%20REPO-00C853?style=flat-square&logo=github&logoColor=white" />
+</div>
+
+<br/>
+
+<details>
+<summary><b>🗂️ View Complete Repository Directory (All 42 Contributed Repositories)</b></summary>
+<br/>
+
+> <sub>Most organization/client repositories are <b>🔒 Private</b> (links open for authorized members).</sub>
+
+#### 🏢 `DCS-TECH-2025` (9 Private Repos)
+| Repository | Language | Visibility |
+| --- | --- | --- |
+| [`DCS-TECH-2025/JRRSU_WEB`](https://github.com/DCS-TECH-2025/JRRSU_WEB) | HTML / .NET | 🔒 Private |
+| [`DCS-TECH-2025/JRRSU_API`](https://github.com/DCS-TECH-2025/JRRSU_API) | C# / .NET | 🔒 Private |
+| [`DCS-TECH-2025/DcsHrmsAppNew`](https://github.com/DCS-TECH-2025/DcsHrmsAppNew) | TypeScript / React Native | 🔒 Private |
+| [`DCS-TECH-2025/Admission_Wallah`](https://github.com/DCS-TECH-2025/Admission_Wallah) | JavaScript | 🔒 Private |
+| [`DCS-TECH-2025/Admission_Wallah_Backend`](https://github.com/DCS-TECH-2025/Admission_Wallah_Backend) | JavaScript | 🔒 Private |
+| [`DCS-TECH-2025/Novaex-Website`](https://github.com/DCS-TECH-2025/Novaex-Website) | TypeScript | 🔒 Private |
+| [`DCS-TECH-2025/Tanot-solution`](https://github.com/DCS-TECH-2025/Tanot-solution) | TypeScript | 🔒 Private |
+| [`DCS-TECH-2025/asha-kiran-foundation`](https://github.com/DCS-TECH-2025/asha-kiran-foundation) | JavaScript | 🔒 Private |
+| [`DCS-TECH-2025/Aaranya-Development-Foundation`](https://github.com/DCS-TECH-2025/Aaranya-Development-Foundation) | JavaScript | 🔒 Private |
+
+#### 🚀 `dcstechnosis2026` (32 Private Repos)
+| Repository | Language | Category |
+| --- | --- | --- |
+| [`dcstechnosis2026/HRMS_node`](https://github.com/dcstechnosis2026/HRMS_node) | JavaScript / Next.js + Node | Enterprise HRMS |
+| [`dcstechnosis2026/DCS_Technosis_Tech_Website`](https://github.com/dcstechnosis2026/DCS_Technosis_Tech_Website) | JavaScript | Company Website |
+| [`dcstechnosis2026/DCS_Technosis_Tech_Website_Backend`](https://github.com/dcstechnosis2026/DCS_Technosis_Tech_Website_Backend) | JavaScript | Company Backend |
+| [`dcstechnosis2026/dcstechnosis.com`](https://github.com/dcstechnosis2026/dcstechnosis.com) | JavaScript | Company Portal |
+| [`dcstechnosis2026/onscreen_next_forntend`](https://github.com/dcstechnosis2026/onscreen_next_forntend) | JavaScript / Next.js | EdTech / OSM |
+| [`dcstechnosis2026/onscreen_node_backend`](https://github.com/dcstechnosis2026/onscreen_node_backend) | JavaScript / Node.js | EdTech / OSM |
+| [`dcstechnosis2026/OMR_node_frontend`](https://github.com/dcstechnosis2026/OMR_node_frontend) | HTML | EdTech / OMR |
+| [`dcstechnosis2026/OMR_backend`](https://github.com/dcstechnosis2026/OMR_backend) | JavaScript / Node.js | EdTech / OMR |
+| [`dcstechnosis2026/school_next_frontend`](https://github.com/dcstechnosis2026/school_next_frontend) | JavaScript / Next.js | EdTech / SMS |
+| [`dcstechnosis2026/school_node_backend`](https://github.com/dcstechnosis2026/school_node_backend) | JavaScript / Node.js | EdTech / SMS |
+| [`dcstechnosis2026/ticket_supporting_system_node_frontend`](https://github.com/dcstechnosis2026/ticket_supporting_system_node_frontend) | JavaScript | Support Desk |
+| [`dcstechnosis2026/ticket_supporting_system_node_backend`](https://github.com/dcstechnosis2026/ticket_supporting_system_node_backend) | JavaScript | Support Desk |
+| [`dcstechnosis2026/garden-booking-node-frontend`](https://github.com/dcstechnosis2026/garden-booking-node-frontend) | JavaScript | Booking Platform |
+| [`dcstechnosis2026/garden-booking-node-backend`](https://github.com/dcstechnosis2026/garden-booking-node-backend) | JavaScript | Booking Platform |
+| [`dcstechnosis2026/garden-booking-react-native`](https://github.com/dcstechnosis2026/garden-booking-react-native) | TypeScript / React Native | Mobile App |
+| [`dcstechnosis2026/Hospital_Management_System_node_frontend`](https://github.com/dcstechnosis2026/Hospital_Management_System_node_frontend) | JavaScript | Healthcare / HMS |
+| [`dcstechnosis2026/Hospital_Management_System_node_backend`](https://github.com/dcstechnosis2026/Hospital_Management_System_node_backend) | JavaScript | Healthcare / HMS |
+| [`dcstechnosis2026/Leadvibe_Frontend`](https://github.com/dcstechnosis2026/Leadvibe_Frontend) | JavaScript | CRM / Leads |
+| [`dcstechnosis2026/LeadVibe_backend`](https://github.com/dcstechnosis2026/LeadVibe_backend) | JavaScript | CRM / Leads |
+| [`dcstechnosis2026/datacodetech.cloud`](https://github.com/dcstechnosis2026/datacodetech.cloud) | TypeScript | Cloud Platform |
+| [`dcstechnosis2026/ecommerce-frontend-next`](https://github.com/dcstechnosis2026/ecommerce-frontend-next) | JavaScript / Next.js | E-Commerce |
+| [`dcstechnosis2026/ecommerce-backend`](https://github.com/dcstechnosis2026/ecommerce-backend) | JavaScript / Node.js | E-Commerce |
+| [`dcstechnosis2026/overseas_food_consultancy`](https://github.com/dcstechnosis2026/overseas_food_consultancy) | TypeScript | Business Website |
+| [`dcstechnosis2026/barcode_management_system_next_frontend-`](https://github.com/dcstechnosis2026/barcode_management_system_next_frontend-) | JavaScript / Next.js | Inventory / Barcode |
+| [`dcstechnosis2026/barcode_management_system_node_backend`](https://github.com/dcstechnosis2026/barcode_management_system_node_backend) | JavaScript / Node.js | Inventory / Barcode |
+| [`dcstechnosis2026/thesis_management_bootstrap_frontend`](https://github.com/dcstechnosis2026/thesis_management_bootstrap_frontend) | JavaScript | Academic / Thesis |
+| [`dcstechnosis2026/finance_accounting_bootstrap_frontend`](https://github.com/dcstechnosis2026/finance_accounting_bootstrap_frontend) | HTML | Finance / Accounting |
+| [`dcstechnosis2026/hostel_management_next_frontend`](https://github.com/dcstechnosis2026/hostel_management_next_frontend) | JavaScript / Next.js | Hostel Management |
+| [`dcstechnosis2026/alumni_management_bootstrap_frontend`](https://github.com/dcstechnosis2026/alumni_management_bootstrap_frontend) | JavaScript | Alumni Portal |
+| [`dcstechnosis2026/typing_master_node`](https://github.com/dcstechnosis2026/typing_master_node) | HTML / Node.js | EdTech Utility |
+| [`dcstechnosis2026/Library_management_system`](https://github.com/dcstechnosis2026/Library_management_system) | HTML | Library System |
+| [`dcstechnosis2026/Transportation_tracking_system`](https://github.com/dcstechnosis2026/Transportation_tracking_system) | JavaScript | Transport / Tracking |
+
+#### 🌐 Personal (`pradeep-chaudhary-dev` — 1 Public Repo)
+| Repository | Language | Visibility |
+| --- | --- | --- |
+| [`pradeep-chaudhary-dev/pradeep-chaudhary-dev`](https://github.com/pradeep-chaudhary-dev/pradeep-chaudhary-dev) | Markdown | 🌐 Public |
+
+</details>
+
 ---
 
 ## 📊 Telemetry & GitHub Analytics
