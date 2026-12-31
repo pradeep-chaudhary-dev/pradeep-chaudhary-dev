@@ -139,18 +139,19 @@ contact:     pradeephantra111@gmail.com
 
 <div align="center">
 
-<!-- Trophies Row -->
-<img src="https://github-profile-trophy.vercel.app/?username=pradeep-chaudhary-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+<!-- Reliable Achievement & Telemetry Pills -->
+<img src="https://img.shields.io/badge/2026%20CONTRIBUTIONS-1%2C400%2B-00D4FF?style=for-the-badge&logo=github&logoColor=0d1117" alt="Contributions" />
+<img src="https://img.shields.io/badge/DEC%202026%20COMMITS-393-7C3AED?style=for-the-badge&logo=git&logoColor=white" alt="Dec Commits" />
+<img src="https://img.shields.io/badge/ACHIEVEMENT-PULL%20SHARK%20x3-00C853?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" />
 
 <br/><br/>
 
-<!-- Stats + Streak Side-by-Side -->
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=pradeep-chaudhary-dev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=7C3AED&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=pradeep-chaudhary-dev&hide_border=true&background=0D1117&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+<!-- Streak Card (Verified Live) -->
+<img height="185" src="https://github-readme-streak-stats.herokuapp.com/?user=pradeep-chaudhary-dev&hide_border=true&background=0D1117&ring=00D4FF&fire=7C3AED&currStreakLabel=00D4FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 
 <br/><br/>
 
-<!-- Full-Width Activity Graph -->
+<!-- Full-Width Activity Graph (Verified Live) -->
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=pradeep-chaudhary-dev&bg_color=0D1117&color=79C0FF&line=00D4FF&point=7C3AED&area=true&area_color=00D4FF&hide_border=true&custom_title=Contribution%20Telemetry%20(Last%2030%20Days)" alt="Contribution Activity Graph" />
 
 </div>
